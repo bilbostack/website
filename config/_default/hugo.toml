@@ -14,7 +14,7 @@ enableRobotsTXT = true
     sponsorsContactEmail = "patrocinios@bilbostack.com"
     sponsorsPaymentDeadline = "2026-12-15"
     sponsorsVisible = false
-    agendaVisible = false
+    agendaVisible = true
     speakersVisible = true
     ticketsOpen = true
     # Networking page (/networking/, ×3 languages). false → removed from the menus, and the

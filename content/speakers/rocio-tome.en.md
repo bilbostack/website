@@ -26,5 +26,11 @@ Blending technical ability with an academic background in behavioural sciences, 
 
 {{</speaker_bio>}}
 
-{{<speaker_talk>}}
+{{<speaker_talk title="What making video games is really like">}}
+Have you ever thought about working professionally in video game development? Or maybe learning it just as a hobby? Or finding out more about how the games you enjoy are made?
+
+In this talk we'll take a quick tour of the main game engines out there, the different professional profiles in the industry and some tips to start creating.
+
+We'll also stop to reflect on how, in an age of hyperproductivity and impossible deadlines, taking time to enjoy the process and invest in ourselves and our knowledge may matter even more than the result of our effort.
+
 {{</speaker_talk>}}
