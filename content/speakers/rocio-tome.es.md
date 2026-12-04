@@ -26,5 +26,11 @@ Combinando su capacidad técnica con una formación académica en ciencias del c
 
 {{</speaker_bio>}}
 
-{{<speaker_talk>}}
+{{<speaker_talk title="Cómo es eso de hacer videojuegos">}}
+¿Te has planteado alguna vez dedicarte profesionalmente al desarrollo de videojuegos? ¿Quizá aprender simplemente como un hobby? ¿Saber más de cómo se desarrollan los juegos que disfrutas?
+
+En esta charla haremos un breve repaso de los principales motores de videojuegos que existen, los distintos perfiles profesionales que hay y algunos consejos para comenzar a crear.
+
+Además, nos pararemos a reflexionar sobre cómo, en una época de hiperproductividad y tiempos imposibles, quizá pararnos a disfrutar del proceso e invertir en nosotras mismas y nuestro conocimiento puede ser incluso más importante que el resultado de nuestro esfuerzo.
+
 {{</speaker_talk>}}

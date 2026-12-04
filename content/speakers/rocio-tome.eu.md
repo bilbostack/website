@@ -26,5 +26,11 @@ Gaitasun teknikoa portaera-zientzietako prestakuntza akademikoarekin uztartuz, a
 
 {{</speaker_bio>}}
 
-{{<speaker_talk>}}
+{{<speaker_talk title="Nolakoa da bideojokoak egitea">}}
+Inoiz pentsatu duzu bideojokoen garapenean profesionalki aritzea? Edo agian zaletasun gisa ikastea besterik ez? Gozatzen dituzun jokoak nola garatzen diren gehiago jakitea?
+
+Hitzaldi honetan, dauden bideojoko-motor nagusiak, profil profesional desberdinak eta sortzen hasteko aholku batzuk labur errepasatuko ditugu.
+
+Gainera, gogoeta egingo dugu nola, hiperproduktibitatearen eta ezinezko epeen garai honetan, prozesuaz gozatzeko eta geure buruan eta gure ezagutzan inbertitzeko geldialdia egitea gure ahaleginaren emaitza baino garrantzitsuagoa izan daitekeen.
+
 {{</speaker_talk>}}
