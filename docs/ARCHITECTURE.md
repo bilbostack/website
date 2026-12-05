@@ -390,7 +390,9 @@ Add new component styles as a partial under the matching folder and `@import` it
 ## JavaScript
 
 `assets/js/main.js` is served minified/fingerprinted (with a Subresource Integrity hash).
-It initializes GSAP ScrollSmoother on `#smooth-wrapper`/`#smooth-content`, wires smooth
+It initializes GSAP ScrollSmoother on `#smooth-wrapper`/`#smooth-content` on non-touch
+devices only (`!ScrollTrigger.isTouch`; touch devices keep native scrolling, since the
+JS-driven scroll felt tiring on iOS — don't re-enable `normalizeScroll`/`smoothTouch`), wires smooth
 scrolling for in-page anchor links, the mobile menu, the agenda day tabs (`initAgendaTabs`),
 and drives scroll-based effects — including `initRevealAnimations()`, the staggered
 scroll-reveal of the speakers grid and program cards, plus the logo "stack" timeline and

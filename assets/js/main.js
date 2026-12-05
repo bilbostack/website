@@ -8,16 +8,16 @@ const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)
 document.addEventListener("DOMContentLoaded", (event) => {
     gsap.registerPlugin(ScrollTrigger, ScrollSmoother, ScrollToPlugin)
 
-    /// ScrollSmoother
-    if (!prefersReducedMotion) {
+    /// ScrollSmoother — desktop (mouse/trackpad) only. On touch devices the page keeps
+    /// the browser's native scrolling: hijacking it (normalizeScroll/smoothTouch) moves
+    /// scrolling onto the JS thread, which on iOS runs below the display refresh rate and
+    /// replaces the system momentum, and some users find that tiring or nauseating.
+    if (!prefersReducedMotion && !ScrollTrigger.isTouch) {
         smoother = ScrollSmoother.create({
             wrapper: "#smooth-wrapper",
             content: "#smooth-content",
             smooth: 1.5,
             effects: true,
-            normalizeScroll: true,
-            smoothTouch: 0.1,
-            ignoreMobileResize: true,
             autoRefreshEvents: "visibilitychange,DOMContentLoaded,load",
             onUpdate: (self) => {
                 ScrollTrigger.update();
@@ -95,17 +95,17 @@ function initHeader() {
         toggleClass: { className: "scrolled", targets: header }
     });
 
-    // Change header class on scroll up
+    // Change header class on scroll up. A small dead zone keeps the header from
+    // flickering in and out on tiny direction changes (momentum, finger jitter).
+    const HEADER_SCROLL_THRESHOLD = 10;
     let lastScrollY = window.pageYOffset;
     window.addEventListener('scroll', () => {
         const currentScrollY = window.pageYOffset;
-        if (currentScrollY < lastScrollY) {
-            header.classList.add('scrolling-up');
-        } else {
-            header.classList.remove('scrolling-up');
-        }
+        const delta = currentScrollY - lastScrollY;
+        if (Math.abs(delta) < HEADER_SCROLL_THRESHOLD) return;
+        header.classList.toggle('scrolling-up', delta < 0);
         lastScrollY = currentScrollY;
-    });
+    }, { passive: true });
 
     // Refresh ScrollTrigger después de un pequeño retraso para asegurar que todo está cargado
     gsap.delayedCall(0.5, () => {
